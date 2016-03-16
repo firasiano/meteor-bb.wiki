@@ -1,6 +1,6 @@
 
 ## 1) Why Meteor?
-* Business
+### Business
 - Meteor offers a lot out of the box while working with other technologies in the ecosystem.
 
 - Meteor is well funded, companies using it are increasing.
@@ -10,7 +10,7 @@ https://www.quora.com/Which-startups-use-Meteor-in-production
 
 - Community is huge.
 
-* Engineering:
+### Engineering:
 - Meteor is a Client, Server, Database Framework takes care of all plumbing for you and allow you to concentrate on developing business value.
 - Changing data will result in DOM update immediately. No callbacks, no bindings, no controllers.
 - Database apis work everywhere.
