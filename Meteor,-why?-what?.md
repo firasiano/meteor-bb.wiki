@@ -1,5 +1,5 @@
 
-## 1) Why Meteor:
+## 1) Why Meteor?
 * Business
 - Meteor offers a lot out of the box while working with other technologies in the ecosystem.
 
