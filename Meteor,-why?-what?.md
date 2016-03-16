@@ -1,5 +1,5 @@
 
-# 1) Why Meteor:
+## 1) Why Meteor:
 * Business
 - Meteor offers a lot out of the box while working with other technologies in the ecosystem.
 
@@ -52,7 +52,7 @@ Ecosystem:
 Eliminate (Hell of Callbacks) with meteor, Fibers provide an abstraction layer for the event loop that allows us to execute functions in sequence 
 https://i.cloudup.com/cO895VekjA.png
 
-# How it works?
+## How it works?
 * User operates on a Single Thread
 * Deps computations are fast
 * 1 Htmljs file for all our templates
