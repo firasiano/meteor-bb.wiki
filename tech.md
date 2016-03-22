@@ -1,9 +1,6 @@
-Meteor create whateverName
-cd whateverName
+1. Meteor create newApp
+1. cd newApp
 Meteor 
-
-Hot Push
-
 
 
 meteor remove insecure
