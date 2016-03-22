@@ -1,19 +1,23 @@
 1. Meteor create newApp
 1. cd newApp
-Meteor 
+1. Meteor 
 
 
-meteor remove insecure
-meteor remove autopublish
+1.meteor remove insecure
+1.meteor remove autopublish
 
-Meteor.publish("Chat", function () {
-	return Chat.find();
-});
+1. ### publish collection
+`Meteor.publish("Chat", function () {`
+	`return Chat.find();`
+`});`
 
-Meteor.subscribe('Chat');
+1. ### subscribe to collection
+`Meteor.subscribe('Chat');`
 
 
-Chat = new Mongo.Collection("chat");
+1. ### create collection
+`Chat = new Mongo.Collection("chat");`
 
 
-meteor add accounts-ui accounts-password
+1. ### Auth0
+`meteor add accounts-ui accounts-password`
