@@ -11,8 +11,9 @@ https://www.quora.com/Which-startups-use-Meteor-in-production
 - Community is huge.
 
 ### Engineering:
-- Meteor is a Client, Server, Database Framework takes care of all plumbing for you and allow you to concentrate on developing business value.
-- Changing data will result in DOM update immediately. No callbacks, no bindings, no controllers.
+- UNIVERSAL JAVASCRIPT, Meteor is a Client, Server, Database Framework.
+- RADICALLY LESS CODE, takes care of all plumbing for you and allow you to concentrate on developing business value.
+- REACTIVE RENDERING, Changing data will result in DOM update immediately. No callbacks, no bindings, no controllers.
 - Database apis work everywhere.
 - Meteor works well with your RESTful Apis but you better use their DDP, (Sub/Pub) protocol.
 The server side runs on top of NodeJs but eliminates callbacks hell.
